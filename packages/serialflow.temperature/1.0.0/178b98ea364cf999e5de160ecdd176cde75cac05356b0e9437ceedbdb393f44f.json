@@ -1,0 +1,9 @@
+{
+  "apiVersion": "0.1",
+  "id": "serialflow.temperature",
+  "version": "1.0.0",
+  "name": "Celsius to Fahrenheit",
+  "description": "Convert temp in °C to degF",
+  "kind": "calculate",
+  "config": "degF = temp * 1.8 + 32"
+}

@@ -1,0 +1,105 @@
+{
+  "apiVersion": "0.1",
+  "items": [
+    {
+      "id": "serialflow.justfloat",
+      "name": "JustFloat",
+      "version": "1.0.0",
+      "kind": "justfloat",
+      "zh": "读取小端浮点数流，自动识别 1–8 路通道。",
+      "en": "Decode 1–8 little-endian float channels.",
+      "sha256": "5d990607dddb2c054324f5ff49a834a93d6e3a46a4c751506a71ac7fd201106e",
+      "size": 245
+    },
+    {
+      "id": "serialflow.firewater",
+      "name": "FireWater",
+      "version": "1.0.0",
+      "kind": "firewater",
+      "zh": "解析以逗号分隔的串口数值和科学计数法。",
+      "en": "Read comma-separated numeric lines.",
+      "sha256": "fb6631e4416e3e2d90b56503eefe490391414bbf03459595954cfc64cd1040d9",
+      "size": 285
+    },
+    {
+      "id": "serialflow.mcp",
+      "name": "MCP",
+      "version": "1.0.0",
+      "kind": "mcp",
+      "zh": "通过本机 AI 客户端试解析串口数据并绘图。仅限 Windows x64。",
+      "en": "Preview and plot RX with a local AI client. Windows x64.",
+      "sha256": "2eaadcb6d3bc7884866326a8735678d2fb5feaaa3e4cf9f0cb0fa998c55ab58e",
+      "size": 552960
+    },
+    {
+      "id": "serialflow.adc-rx",
+      "name": "ADC RX",
+      "version": "1.0.0",
+      "kind": "regex",
+      "zh": "提取有符号 ADC 采样值和帧序号。",
+      "en": "AA 55 · signed 16-bit ADC · sequence · 0D 0A",
+      "sha256": "e761e9af50bb4fe93cdf7fd3686aacc48bfe0cd30b6471daa458f8c3a20bfbf9",
+      "size": 966
+    },
+    {
+      "id": "serialflow.sensor-rx",
+      "name": "Sensor RX",
+      "version": "1.0.0",
+      "kind": "regex",
+      "zh": "从 UTF-8 传感器消息中提取温度和状态。",
+      "en": "UTF-8 · S:25.5,OK,温度1",
+      "sha256": "4c144b64596d2ac53bfc70d5ff0adb2cba2752fd4b27b64d1076567fddb21dd2",
+      "size": 676
+    },
+    {
+      "id": "serialflow.fft",
+      "name": "FFT 8",
+      "version": "1.0.0",
+      "kind": "calculate",
+      "zh": "计算 8 点频谱和各频率分量的幅度。",
+      "en": "8-point spectrum of x, DC and four single-sided amplitudes",
+      "sha256": "9b15d86f67d899fdcd4fc05c5b07e673b3d24fd5a18789a6c83eb05ac9ef5945",
+      "size": 3011
+    },
+    {
+      "id": "serialflow.imu",
+      "name": "IMU filter",
+      "version": "1.0.0",
+      "kind": "calculate",
+      "zh": "计算加速度模长并进行低通滤波。",
+      "en": "Acceleration magnitude and low-pass filter",
+      "sha256": "1af89b1e7a2f359a1fae5e5f8b65b8971391f55fe9beb5bc173e51a27f36ecc3",
+      "size": 508
+    },
+    {
+      "id": "serialflow.kalman",
+      "name": "Kalman 1D",
+      "version": "1.0.0",
+      "kind": "calculate",
+      "zh": "使用一维卡尔曼滤波器平滑数值。",
+      "en": "Scalar random-walk filter for x, Q = 0.01 and R = 1",
+      "sha256": "c4a892c67b58fbdf358a14332d08427a76a5044d808e43e67ad638b9d47fe5de",
+      "size": 619
+    },
+    {
+      "id": "serialflow.millivolts",
+      "name": "mV → V",
+      "version": "1.0.0",
+      "kind": "calculate",
+      "zh": "将毫伏转换为伏。",
+      "en": "Convert millivolts to volts.",
+      "sha256": "1f7f866466ba98c9db4c1a2c1700fa945a8569b902355faae205c6fbc5f56e9f",
+      "size": 153
+    },
+    {
+      "id": "serialflow.temperature",
+      "name": "Celsius to Fahrenheit",
+      "version": "1.0.0",
+      "kind": "calculate",
+      "zh": "将摄氏度转换为华氏度。",
+      "en": "Convert temp in °C to degF",
+      "sha256": "178b98ea364cf999e5de160ecdd176cde75cac05356b0e9437ceedbdb393f44f",
+      "size": 226
+    }
+  ]
+}

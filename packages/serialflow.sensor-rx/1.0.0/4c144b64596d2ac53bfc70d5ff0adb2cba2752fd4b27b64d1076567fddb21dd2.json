@@ -1,0 +1,9 @@
+{
+  "apiVersion": "0.1",
+  "id": "serialflow.sensor-rx",
+  "name": "Sensor RX",
+  "version": "1.0.0",
+  "description": "UTF-8 · S:25.5,OK,温度1",
+  "kind": "regex",
+  "config": "@module:{\"steps\":[[\"literal\",0],[\"packet\",\"number\",0],[\"option\",\"offset\"],[\"+\",1,2],[\"literal\",1],[\"packet\",\"equals\",1,\"OK\"],[\"literal\",2],[\"packet\",\"startsWith\",2,\"温度\"],[\"previous\",\"count\"],[\"+\",8,4]],\"outputs\":{\"temp\":3,\"ok\":5,\"thermal\":7,\"count\":9},\"stream\":{\"type\":\"text\",\"prefix\":\"S:\",\"separator\":\",\"},\"controls\":[{\"type\":\"number\",\"key\":\"offset\",\"label\":\"Offset (°C)\",\"min\":-50,\"max\":50,\"default\":0}]}"
+}

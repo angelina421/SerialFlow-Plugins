@@ -1,0 +1,8 @@
+{
+  "apiVersion": "0.1",
+  "id": "serialflow.millivolts",
+  "version": "1.0.0",
+  "name": "mV → V",
+  "kind": "calculate",
+  "config": "ch1 * 0.001"
+}

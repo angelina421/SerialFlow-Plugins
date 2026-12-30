@@ -1,0 +1,17 @@
+{
+  "apiVersion": "0.1",
+  "id": "serialflow.justfloat",
+  "version": "1.0.0",
+  "kind": "justfloat",
+  "name": "JustFloat",
+  "config": {
+    "encoding": "f32le",
+    "end": [
+      0,
+      0,
+      128,
+      127
+    ],
+    "limit": 36
+  }
+}

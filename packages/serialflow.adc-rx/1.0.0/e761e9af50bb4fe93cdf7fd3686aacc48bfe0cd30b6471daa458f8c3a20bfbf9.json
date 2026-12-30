@@ -1,0 +1,9 @@
+{
+  "apiVersion": "0.1",
+  "id": "serialflow.adc-rx",
+  "name": "ADC RX",
+  "version": "1.0.0",
+  "description": "AA 55 · signed 16-bit ADC · sequence · 0D 0A",
+  "kind": "regex",
+  "config": "@module:{\"steps\":[[\"option\",\"order\"],[\"literal\",2],[\"packet\",\"i16be\",2],[\"packet\",\"i16le\",2],[\"select\",0,2,3],[\"option\",\"scale\"],[\"*\",4,5],[\"option\",\"invert\"],[\"neg\",6],[\"select\",7,8,6],[\"literal\",4],[\"packet\",\"byte\",4],[\"previous\",\"count\"],[\"literal\",1],[\"+\",12,13]],\"outputs\":{\"mV\":9,\"seq\":11,\"count\":14},\"stream\":{\"type\":\"bytes\",\"size\":7,\"header\":[170,85],\"trailer\":[13,10]},\"controls\":[{\"type\":\"number\",\"key\":\"scale\",\"label\":\"mV / count\",\"min\":0.001,\"max\":100,\"default\":1},{\"type\":\"select\",\"key\":\"order\",\"label\":\"Byte order\",\"choices\":[\"Little endian\",\"Big endian\"],\"default\":0},{\"type\":\"toggle\",\"key\":\"invert\",\"label\":\"Invert\",\"default\":0}]}"
+}

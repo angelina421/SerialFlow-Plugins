@@ -1,0 +1,9 @@
+{
+  "apiVersion": "0.1",
+  "id": "serialflow.kalman",
+  "name": "Kalman 1D",
+  "version": "1.0.0",
+  "description": "Scalar random-walk filter for x, Q = 0.01 and R = 1",
+  "kind": "calculate",
+  "config": "@module:{\"steps\":[[\"previous\",\"variance\"],[\"literal\",0],[\"===\",0,1],[\"input\",\"x\"],[\"previous\",\"estimate\"],[\"select\",2,3,4],[\"literal\",1],[\"previous\",\"variance\"],[\"literal\",0.01],[\"+\",7,8],[\"select\",2,6,9],[\"+\",10,6],[\"/\",10,11],[\"input\",\"x\"],[\"-\",13,5],[\"*\",12,14],[\"+\",5,15],[\"-\",6,12],[\"*\",17,10]],\"outputs\":{\"estimate\":16,\"variance\":18,\"gain\":12}}"
+}

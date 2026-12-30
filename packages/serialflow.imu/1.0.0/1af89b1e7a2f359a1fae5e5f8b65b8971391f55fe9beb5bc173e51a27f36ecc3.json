@@ -1,0 +1,9 @@
+{
+  "apiVersion": "0.1",
+  "id": "serialflow.imu",
+  "name": "IMU filter",
+  "version": "1.0.0",
+  "description": "Acceleration magnitude and low-pass filter",
+  "kind": "calculate",
+  "config": "@module:{\"steps\":[[\"input\",\"ax\"],[\"input\",\"ay\"],[\"hypot\",0,1],[\"input\",\"az\"],[\"hypot\",2,3],[\"previous\",\"filtered\"],[\"literal\",10],[\">\",4,6],[\"literal\",0.5],[\"literal\",0.25],[\"select\",7,8,9],[\"-\",4,5],[\"*\",10,11],[\"+\",5,12]],\"outputs\":{\"magnitude\":4,\"filtered\":13}}"
+}

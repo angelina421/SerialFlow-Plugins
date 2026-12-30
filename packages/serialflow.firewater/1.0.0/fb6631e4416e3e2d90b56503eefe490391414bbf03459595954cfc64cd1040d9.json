@@ -1,0 +1,17 @@
+{
+  "apiVersion": "0.1",
+  "id": "serialflow.firewater",
+  "version": "1.0.0",
+  "kind": "firewater",
+  "name": "FireWater",
+  "config": {
+    "encoding": "decimal",
+    "end": [
+      10
+    ],
+    "limit": 1024,
+    "separator": ",",
+    "prefix": ":",
+    "exclude": "image:"
+  }
+}
